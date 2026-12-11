@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Video files (downloads and recordings are too large for git)
+*.mov
+*.mp4
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.flv
+*.part
+*.ytdl
+
+# Audio
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Editor / misc
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
